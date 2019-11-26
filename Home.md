@@ -2,9 +2,8 @@
 # Personal Site wiki
 
 ## Posts to write 
-[ ] 
-[ ] Node.js API design
-[ ] Serverless computing
+- [ ] Node.js API design
+- [ ] Serverless computing
 
 
 ### Colors I like 
